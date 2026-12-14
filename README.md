@@ -54,6 +54,12 @@ $ ./bmi --lb 154 --in 69 --json
 }
 ```
 
+## Exit codes
+
+- `0` report printed
+- `1` invalid or incomplete measurement
+- `2` flag parsing error
+
 ## Tests
 
 ```
